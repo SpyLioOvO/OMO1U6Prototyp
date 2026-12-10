@@ -1,20 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Ordinace MedPoint – Online rezervační systém
 
-# Run and deploy your AI Studio app
+Prototyp webové aplikace pro online rezervaci termínů v ordinaci, automatickou správu kartotéky pacientů a triáž nestandardních žádostí pro sestru.
 
-This contains everything you need to run your app locally.
+## Spuštění aplikace
 
-View your app in AI Studio: https://ai.studio/apps/2303a19d-a729-42e7-b521-334d06bc1d52
+1. **Instalace závislostí:**
+   ```bash
+   npm install
+   ```
 
-## Run Locally
+2. **Spuštění vývojového serveru:**
+   ```bash
+   npm run dev
+   ```
 
-**Prerequisites:**  Node.js
+3. Otevřete v prohlížeči lokální adresu zobrazenou v terminálu (obvykle `http://localhost:5173`).
 
+## Hlavní funkce
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+* **Rezervační portál pro pacienty:** Výběr volného dne a času, automatická validace formuláře se zvýrazněním chybných polí a okamžitá nabídka náhradních termínů, pokud se zvolený slot mezitím obsadí.
+* **Automatická triáž a kartotéka:** Automatické vyhledání či registrace pacienta a směrování žádostí podle pravidel (standardní prohlídky se schválí automaticky, výjimky přechází k sestře).
+* **Rozhraní sestry:** Fronta výjimek k posouzení s předvyplněnými údaji, důvodem výjimky, schválením či zamítnutím jedním kliknutím, přehledem kalendáře a logem notifikací.
