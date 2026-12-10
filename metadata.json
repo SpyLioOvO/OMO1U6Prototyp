@@ -1,0 +1,6 @@
+{
+  "name": "Ordinace MedPoint — Rezervační a triážní systém",
+  "description": "Online rezervační portál ordinace s automatickou validací rodného čísla, transakční kontrolou termínů, pravidly triáže a rozhraním pro sestru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
